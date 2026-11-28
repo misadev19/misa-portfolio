@@ -1,6 +1,6 @@
-import { FaEnvelope } from "react-icons/fa";
 import { translations } from "../i18n";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
+import SectionTransition from "./SectionTransition";
 
 export default function Contact() {
   const { language } = useLanguage();
@@ -8,17 +8,28 @@ export default function Contact() {
 
   return (
     <section id="contact" className="contact">
-      <h1 className="logo">Contact</h1>
+      <div className="contact-inner">
+        <p className="contact-eyebrow">{t.contact.eyebrow}</p>
 
-      <div className="contact-content">
-        <p>{t.contact.description}</p>
+        <h2 className="contact-title">{t.contact.title}</h2>
+
+        <div className="contact-content">
+          <p>{t.contact.description}</p>
+        </div>
+
+        <div className="contact-email-area">
+          <a
+            href="mailto:hello.misa.dev@gmail.com"
+            className="contact-email-link"
+          >
+            hello.misa.dev@gmail.com
+          </a>
+        </div>
       </div>
 
-      <p className="email-address">hello.misa.dev@gmail.com</p>
-      <a href="mailto:hello.misa.dev@gmail.com" className="btn">
-        {t.contact.email}
-        <FaEnvelope />
-      </a>
+      <p className="contact-copyright">© 2026 Misa. All rights reserved.</p>
+
+      <SectionTransition />
     </section>
   );
 }

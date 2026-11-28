@@ -1,0 +1,37 @@
+/* ========================================
+   Layout
+======================================== */
+
+.site-layout {
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .about,
+  .projects,
+  .contact {
+    scroll-margin-top: 64px;
+  }
+}
+
+/* ========================================
+   Mobile Scroll Offset
+======================================== */
+
+@media (max-width: 768px) {
+  .about,
+  .projects,
+  .contact {
+    scroll-margin-top: 64px;
+  }
+}

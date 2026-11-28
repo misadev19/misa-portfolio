@@ -1,0 +1,330 @@
+/* ========================================
+   Hero
+======================================== */
+
+.hero {
+  min-height: calc(100dvh - 40px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  position: relative;
+
+  padding: 100px clamp(30px, 8vw, 120px) 120px;
+
+  box-sizing: border-box;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 850px;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: #666;
+
+  margin-bottom: 30px;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  font-family: var(--font-display);
+  margin: 0 0 30px;
+  margin-bottom: 28px;
+}
+
+.hero-title-intro {
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+}
+
+.hero-title-name {
+  font-size: clamp(76px, 11vw, 144px);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 0.95;
+}
+
+.hero-role {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3vw, 32px);
+
+  margin-bottom: 26px;
+}
+
+.hero-location {
+  font-size: 15px;
+  color: #666;
+}
+
+.hero-description {
+  max-width: 560px;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.9;
+
+  color: #333;
+
+  margin-bottom: 35px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.hero-link-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: #000;
+  color: #fff;
+
+  padding: 14px 24px;
+  border-radius: 999px;
+
+  font-family: var(--font-display);
+  font-size: 15px;
+  text-decoration: none;
+
+  transition: box-shadow 0.3s ease;
+}
+
+.hero-link-primary:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero-link-primary:active {
+  transform: translateY(4px);
+}
+
+/* ========================================
+   Hero Animation
+======================================== */
+
+.hero-bottom {
+  position: absolute;
+  left: clamp(30px, 8vw, 120px);
+  right: clamp(30px, 8vw, 120px);
+  bottom: 35px;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #000;
+}
+
+.hero-bottom-label {
+  flex-shrink: 0;
+
+  opacity: 0;
+  transform: translateY(15px);
+
+  animation: hero-bottom-reveal 1s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards;
+}
+
+.hero-bottom-line {
+  flex: 1;
+  height: 1px;
+
+  background: #e5e5e5;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bottom-line span {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  background: #000;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  animation: hero-line-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.1s forwards;
+}
+
+/* Right-side vertical text */
+
+.hero-side-label {
+  position: absolute;
+  right: var(--right-line-position);
+
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+
+  color: #000;
+  white-space: nowrap;
+
+  transform: rotate(-90deg);
+  transform-origin: right bottom;
+
+  opacity: 0;
+  animation: hero-side-reveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.3s forwards;
+
+  pointer-events: none;
+}
+
+/* Animation */
+
+@keyframes hero-bottom-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-line-reveal {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hero-side-reveal {
+  from {
+    opacity: 0;
+    transform: rotate(-90deg) translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotate(-90deg) translateY(0);
+  }
+}
+
+@keyframes hero-horizontal-grow {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ========================================
+   Hero Mobile
+======================================== */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: calc(100dvh - 64px);
+
+    padding: 100px 25px 100px;
+
+    justify-content: center;
+  }
+
+  /* Hide right decoration on mobile */
+  .hero-side-label,
+  .section-transition {
+    display: none;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    margin-bottom: 22px;
+  }
+
+  .hero-title {
+    margin-bottom: 22px;
+  }
+
+  .hero-title-intro {
+    font-size: 25px;
+  }
+
+  .hero-title-name {
+    font-size: clamp(68px, 16vw, 100px);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-role {
+    font-size: 23px;
+    gap: 6px;
+    margin-bottom: 22px;
+  }
+
+  .hero-location {
+    font-size: 14px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 30px;
+  }
+
+  .hero-actions {
+    gap: 20px;
+  }
+
+  .hero-bottom {
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+
+    gap: 15px;
+    font-size: 9px;
+  }
+
+  :root {
+    --right-line-position: 20px;
+  }
+
+  .hero-side-label {
+    right: var(--right-line-position);
+  }
+}
+
+/* ========================================
+   Section Transition
+======================================== */
+
+.section-transition {
+  position: absolute;
+  top: 0;
+  right: var(--right-line-position);
+  bottom: 0;
+
+  width: 1px;
+  background: #bdbdbd;
+
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .section-transition {
+    right: var(--right-line-position);
+  }
+}

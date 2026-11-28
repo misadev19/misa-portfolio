@@ -1,0 +1,400 @@
+/* ========================================
+   Projects
+======================================== */
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 120px clamp(25px, 6vw, 90px);
+}
+
+/* Projects Heading */
+
+.projects-heading {
+  width: 100%;
+  max-width: 1100px;
+  margin-bottom: 20px;
+}
+
+.projects-heading .about-eyebrow {
+  margin-bottom: 12px;
+}
+
+.projects-heading .logo {
+  margin: 0 0 18px;
+}
+
+.projects-description {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 2;
+  color: #666;
+  margin: 0;
+}
+
+.project-grid {
+  width: 100%;
+  max-width: 1100px;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 55px 35px;
+
+  margin-top: 45px;
+}
+
+.project-card {
+  min-width: 0;
+  cursor: pointer;
+}
+
+.project-image {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+.project-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+
+  transition: transform 0.5s ease;
+}
+
+.project-card-info {
+  padding-top: 15px;
+}
+
+.project-card h3 {
+  margin: 0;
+
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.project-featured-label {
+  display: block;
+
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+
+  color: #666;
+
+  margin-bottom: 10px;
+}
+
+.project-card-description {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.8;
+
+  color: #333;
+
+  margin-top: 8px;
+}
+
+/* Featured Project */
+
+.project-card-featured {
+  grid-column: 1 / -1;
+}
+
+.project-card-featured .project-card-info {
+  padding-top: 20px;
+}
+
+.project-card-featured h3 {
+  font-size: 27px;
+}
+
+.project-card-featured .project-image img {
+  aspect-ratio: 16 / 7;
+}
+
+/* Project Hover */
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-overlay p {
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+
+.project-card:hover .project-overlay,
+.project-card:focus-visible .project-overlay {
+  opacity: 1;
+}
+
+.project-card:hover img {
+  transform: scale(1.04);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 5px;
+}
+
+/* Projects Mobile */
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 90px 25px;
+  }
+
+  .projects-heading {
+    margin-bottom: 10px;
+  }
+
+  .projects-description {
+    font-size: 13px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+
+    margin-top: 35px;
+  }
+
+  .project-card-featured {
+    grid-column: auto;
+  }
+
+  .project-card-featured .project-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-card-featured h3 {
+    font-size: 24px;
+  }
+
+  .project-card h3 {
+    font-size: 19px;
+  }
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 30px 20px;
+}
+
+.modal-content {
+  position: relative;
+
+  width: 90%;
+  max-width: 700px;
+  max-height: 90vh;
+
+  background: white;
+  padding: 60px 50px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  overflow: hidden;
+}
+
+.modal-scroll {
+  max-height: calc(90vh - 120px);
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-gutter: stable;
+}
+
+.tech-stack {
+  text-align: left;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+
+  color: #777;
+
+  margin-bottom: 35px;
+}
+
+.modal-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+
+  margin-top: 30px;
+}
+
+.modal-links a {
+  color: black;
+
+  font-family: var(--font-display);
+  font-size: 16px;
+
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  border-bottom: 1px solid transparent;
+
+  transition: 0.3s;
+}
+
+.modal-links a:hover {
+  border-bottom: 1px solid black;
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.modal-description {
+  text-align: left;
+
+  font-family: var(--font-body);
+  line-height: 1.9;
+
+  color: #333;
+
+  margin-bottom: 25px;
+}
+
+.modal-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  display: block;
+}
+
+/* ========================================
+   Projects Modal Mobile
+======================================== */
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .modal-content {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90dvh;
+
+    padding: 55px 24px 30px;
+
+    border-radius: 16px;
+    text-align: left;
+  }
+
+  .modal-scroll {
+    max-height: calc(90dvh - 85px);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .modal-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+
+    font-size: 22px;
+    z-index: 2;
+  }
+
+  .modal-image {
+    width: 100%;
+    max-height: 200px;
+
+    object-fit: cover;
+
+    margin-bottom: 22px;
+    border-radius: 10px;
+  }
+
+  .modal-content h2 {
+    text-align: left;
+
+    font-size: 23px;
+    line-height: 1.35;
+
+    margin: 0 0 16px;
+
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .modal-description {
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0 0 22px;
+  }
+
+  .tech-stack {
+    font-size: 12px;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+
+    overflow-wrap: anywhere;
+  }
+
+  .modal-links {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-top: 0;
+    padding-bottom: 5px;
+  }
+
+  .modal-links a {
+    font-size: 14px;
+
+    min-height: 40px;
+    align-items: center;
+  }
+}

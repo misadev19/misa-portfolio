@@ -5,33 +5,63 @@ export default {
     contact: "Contact",
   },
 
-  about: {
-    name: "Misa",
-    role: "Frontend Engineer / App Developer",
+  webClap: {
+    thankYou: "Thanks for your support!",
+    message: "It means a lot to me.",
+  },
 
-    intro:
-      "I create websites and applications with React and JavaScript, focusing on simplicity, functionality, and enjoyable user experiences.",
+  hero: {
+    description:
+      "I design, build, and continuously improve apps that make everyday life a little simpler.",
+  },
+
+  projects: {
+    description:
+      "A collection of projects I have independently planned, developed, and maintained.",
+    viewDetail: "View Details",
+    featuredDescription: "A productivity app available on the App Store.",
+    techStack: "Tech Stack: ",
+    close: "Close",
+  },
+
+  about: {
+    labels: {
+      heading: "A LITTLE ABOUT ME",
+      profile: "PROFILE",
+      expertise: "EXPERTISE",
+      approach: "MY APPROACH",
+      beyondDevelopment: "BEYOND DEVELOPMENT",
+    },
+    name: "Misa",
+
+    intro: "I build apps solo and love crafting atmospheric websites.",
 
     whatIDo: {
       title: "What I Do",
 
       items: [
         {
-          title: "Frontend Development",
-          description:
-            "I create websites and web applications with React, focusing on both functionality and thoughtful design.",
-          tech: "React · JavaScript · Vite",
-        },
-        {
           title: "Mobile Development",
           description:
-            "I develop mobile applications with React Native and Expo, creating products designed for real-world use.",
-          tech: "React Native · Expo",
+            "I develop and maintain mobile applications designed for real-world use.",
+          tech: "React Native · Expo · TypeScript",
+        },
+        {
+          title: "Frontend Development",
+          description:
+            "I create user-friendly websites and interfaces that balance thoughtful design with functionality.",
+          tech: "React · TypeScript · JavaScript · HTML · CSS · Vite",
+        },
+        {
+          title: "Backend Development",
+          description:
+            "I have hands-on experience in server-side and database development through team-based business system projects. In my personal projects, I also build and manage data structures using Firebase and Cloud Firestore.",
+          tech: "Java · C# · Python · SQL · Firebase · Cloud Firestore",
         },
         {
           title: "UI / UX",
           description:
-            "I value interfaces that are simple, intuitive, and easy to use without unnecessary complexity.",
+            "I value intuitive, user-friendly interfaces without unnecessary complexity.",
           tech: "Simple · Intuitive · User-focused",
         },
       ],
@@ -44,18 +74,14 @@ export default {
 
     moreAboutMe: {
       title: "A Little More About Me",
-      text: "I spent a year living and working in Canada on a Working Holiday, where I experienced different cultures and perspectives. I communicate in both Japanese and English, and I enjoy exploring new technologies and ideas through my work.",
+      text: 'I spent a year in Canada on a working holiday during university and can communicate in both Japanese and English. I\'ve been a fan of "Black Butler" for 15 years, and gin is my drink of choice.',
     },
   },
 
-  projects: {
-    viewDetail: "View Details",
-    techStack: "Tech Stack: ",
-  },
-
   contact: {
+    eyebrow: "GET IN TOUCH",
+    title: "Contact",
     description:
-      "I'm available for website development projects and front-end development opportunities.",
-    email: "Send Email",
+      "Whether it's about a project or just a hello, feel free to reach out.",
   },
 };

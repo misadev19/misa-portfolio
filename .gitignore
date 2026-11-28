@@ -7,10 +7,26 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
+
+# Build output
 dist
 dist-ssr
+coverage/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local files
 *.local
+
+# Private keys
+*.pem
+*.key
 
 # Editor directories and files
 .vscode/*

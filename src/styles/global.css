@@ -1,0 +1,36 @@
+:root {
+  --font-display: "Manrope", sans-serif;
+  --font-body: "Inter", "Noto Sans JP", sans-serif;
+  --font-mono: "Geist Mono", "Noto Sans JP", monospace;
+
+  --right-line-position: 30px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+.about,
+.projects,
+.contact {
+  position: relative;
+}
+
+/* Technical Typography */
+
+.hero-eyebrow,
+.about-eyebrow,
+.about-label,
+.project-featured-label,
+.contact-eyebrow {
+  font-family: var(--font-mono);
+}

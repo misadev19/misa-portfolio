@@ -105,6 +105,7 @@
 }
 
 .sidebar-github,
+.sidebar-x,
 .language-toggle {
   width: 36px;
   height: 36px;
@@ -118,11 +119,22 @@
 }
 
 .sidebar-github:hover,
+.sidebar-x:hover,
 .language-toggle:hover {
   color: #fff;
 }
+
 .sidebar-github {
   text-decoration: none;
+}
+
+.sidebar-x {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.25s ease;
 }
 
 .language-menu {

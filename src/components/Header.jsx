@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "../context/useLanguage";
-import { FaGithub } from "react-icons/fa";
+
 import { FiGlobe } from "react-icons/fi";
+import { FaGithub, FaXTwitter } from "react-icons/fa6";
 import WebClap from "./WebClap";
 
 const navItems = [
@@ -141,6 +142,15 @@ export default function Header() {
               aria-label="GitHub"
             >
               <FaGithub size={30} />
+            </a>
+            <a
+              href="https://x.com/misadev19"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sidebar-x"
+              aria-label="X"
+            >
+              <FaXTwitter size={27} />
             </a>
           </div>
         </div>

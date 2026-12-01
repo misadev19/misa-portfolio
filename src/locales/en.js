@@ -49,13 +49,13 @@ export default {
         {
           title: "Frontend Development",
           description:
-            "I create user-friendly websites and interfaces that balance thoughtful design with functionality.",
+            "I create intuitive websites and interfaces that balance strong design with functionality. I also bring front-end implementation experience from team-based business system development.",
           tech: "React · TypeScript · JavaScript · HTML · CSS · Vite",
         },
         {
           title: "Backend Development",
           description:
-            "I have hands-on experience in server-side and database development through team-based business system projects. In my personal projects, I also build and manage data structures using Firebase and Cloud Firestore.",
+            "I have hands-on experience in server-side and database development through team-based business system projects. In my personal work, I also build and manage data structures using Firebase and Cloud Firestore.",
           tech: "Java · C# · Python · SQL · Firebase · Cloud Firestore",
         },
         {

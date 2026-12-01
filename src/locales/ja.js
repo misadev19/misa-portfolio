@@ -51,13 +51,13 @@ export default {
         {
           title: "Frontend Development",
           description:
-            "デザインと機能性を両立した、使いやすいWebサイトやインターフェースを制作しています。",
+            "デザインと機能性を両立した、使いやすいWebサイトやインターフェースを制作しています。業務システムのチーム開発でもフロントエンドの実装を経験しています。",
           tech: "React · TypeScript · JavaScript · HTML · CSS · Vite",
         },
         {
           title: "Backend Development",
           description:
-            "業務システムのチーム開発を通じて、サーバーサイド開発やデータベース関連の開発を経験しています。また、個人開発ではFirebaseやCloud Firestoreを活用したデータ管理にも取り組んでいます。",
+            "業務システムのチーム開発を通じて、サーバーサイドやデータベース関連の開発を経験しています。個人開発ではFirebaseやCloud Firestoreを活用したデータ管理にも取り組んでいます。",
           tech: "Java · C# · Python · SQL · Firebase · Cloud Firestore",
         },
         {

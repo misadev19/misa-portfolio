@@ -17,7 +17,7 @@ export default {
 
   projects: {
     description:
-      "A collection of projects I have independently planned, developed, and maintained.",
+      "A collection of projects I have planned, developed, and maintained.",
     viewDetail: "View Details",
     featuredDescription: "A productivity app available on the App Store.",
     techStack: "Tech Stack: ",
@@ -34,7 +34,7 @@ export default {
     },
     name: "Misa",
 
-    intro: "I build apps solo and love crafting atmospheric websites.",
+    intro: "I build apps and love crafting atmospheric websites.",
 
     whatIDo: {
       title: "What I Do",

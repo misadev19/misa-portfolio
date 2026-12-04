@@ -16,8 +16,7 @@ export default {
   },
 
   projects: {
-    description:
-      "個人で企画・開発・運用まで行っているプロジェクトを紹介しています。",
+    description: "企画・開発・運用まで行っているプロジェクトを紹介しています。",
     viewDetail: "詳細を見る",
     featuredDescription:
       "App Storeで公開中のカレンダー・ToDo・メモのオールインワンアプリ",
@@ -36,7 +35,7 @@ export default {
     name: "Misa",
 
     intro:
-      "個人でアプリを開発・運用しています。世界観重視のWebサイトを作るのも好きです。",
+      "アプリを開発・運用しています。世界観重視のWebサイトを作るのも好きです。",
 
     whatIDo: {
       title: "What I Do",
